@@ -1,0 +1,224 @@
+{
+  "checked_by_calculation": [
+    {
+      "contained": true,
+      "flagged": false,
+      "id": "AUD-01",
+      "kind": "checked_by_calculation",
+      "note": "Exact nesting check and width-reduction factor (4.75e11x).",
+      "printed_claim": "Review #1991 refines #731 eta_1 enclosure inside #731's interval",
+      "printed_numeric": 475000000000.0,
+      "recomputed": 475000000000.00006,
+      "rel_diff": 1.284950657894737e-16,
+      "source": "OpenRSI #731 & #1991",
+      "tol_rel": 0.05,
+      "width_1991": 2e-24,
+      "width_731": 9.5e-13
+    },
+    {
+      "flagged": false,
+      "id": "AUD-02",
+      "kind": "checked_by_calculation",
+      "note": "Matches rounded 4-digit value of #1991 (0.34284578...; +0.013% truncation).",
+      "printed_claim": "Reported first anti-resonance mass ratio epsilon_1 = 0.3428",
+      "printed_numeric": 0.3428,
+      "recomputed": 0.3428457811498982,
+      "rel_diff": 0.00013355061230521428,
+      "source": "arXiv:2408.15837v1 p. 6-7 (reprinting Phys. Rev. E 83, 036606 Fig. 5)",
+      "tol_rel": 0.0005
+    },
+    {
+      "E_over_P2_1991": 0.34025945456126755,
+      "flagged": false,
+      "id": "AUD-03",
+      "kind": "checked_by_calculation",
+      "note": "Exact (1-eta_1)/(1+eta_1) evaluated at #1991 eta_1; E/P^2 = [0.340259454561 +/- 2.68e-13]",
+      "printed_claim": "Exact force-center offset (1 - eta_1)/(1 + eta_1) and speed-invariant E/P^2",
+      "printed_numeric": 0.48937,
+      "recomputed": 0.4893743034940104,
+      "rel_diff": 8.793947341217166e-06,
+      "source": "OpenRSI #6072 Sec. 4 & #1991",
+      "tol_rel": 0.0005
+    },
+    {
+      "Dr_exact": 49.952855544134586,
+      "Dstar_exact": 12.488213886033646,
+      "flagged": false,
+      "id": "AUD-04",
+      "kind": "checked_by_calculation",
+      "note": "Exact 80-dps Arb checks: ||D_r|| <= [49.95285554 +/- 4.14e-9] <= 54, ||D_*|| <= [12.48821389 +/- 3.97e-9] <= 15.",
+      "printed_claim": "||D||_w <= 2/(ln 2)^2 < 5; ||D_r|| <= 54 (2<r<3); ||D_*|| <= 15",
+      "printed_numeric": 4.162738,
+      "recomputed": 4.1627379620112155,
+      "rel_diff": 9.125912935792468e-09,
+      "source": "OpenRSI #731 submission/proof.md Sec. 2 & force-check/proof.md Sec. 1",
+      "tol_rel": 1e-05
+    },
+    {
+      "a0": 0.21723362821122166,
+      "flagged": false,
+      "id": "AUD-05",
+      "kind": "checked_by_calculation",
+      "note": "Exact root z* = [4.49340945791 +/- 9.37e-13], a_0 = [0.217233628211 +/- 2.22e-13], A_0 = [1.10328311335 +/- 3.61e-12].",
+      "printed_claim": "a_0 = -inf sin(z)/z = 0.217234..., A_0 = sqrt(1 + a_0) = 1.10328...",
+      "printed_numeric": 1.10328,
+      "recomputed": 1.103283113353604,
+      "rel_diff": 2.821907044480073e-06,
+      "source": "arXiv:1502.01995v1 p. 6 (Kevrekidis, Stefanov & Xu 2015)",
+      "tol_rel": 1e-05,
+      "z_star": 4.493409457909064
+    },
+    {
+      "flagged": false,
+      "id": "AUD-06",
+      "kind": "checked_by_calculation",
+      "note": "Exact SymPy: m=4, B=sqrt(10)/5 (verify compacton PDE coefficient).",
+      "printed_claim": "Hertzian p=3/2 Nesterenko compacton: m=4, B=sqrt(2/5)=0.6324555",
+      "printed_numeric": 0.6324555,
+      "recomputed": 0.6324555320336759,
+      "rel_diff": 5.0649691455087924e-08,
+      "source": "arXiv:2408.15837v1 p. 4 Eqs. (7)-(8) (Chong & Kevrekidis 2024)",
+      "tol_rel": 1e-06
+    },
+    {
+      "flagged": true,
+      "id": "AUD-07",
+      "kind": "checked_by_calculation",
+      "note": "FLAGGED TYPO: printed Eq. (4) cancels -F(y_{n-1})+F(y_{n-1}) to 0 (missing -F(y_{n+1}) term; residual = F_nm1 + F_np1).",
+      "printed_claim": "Printed strain equation: y''_n = 2F(y_n) - F(y_{n-1}) + F(y_{n-1})",
+      "printed_numeric": 0.0,
+      "recomputed": 1.0,
+      "rel_diff": 9.999999999999999e+29,
+      "source": "arXiv:2408.15837v1 p. 3 Eq. (4) (visually inspected PNG)",
+      "tol_rel": 1e-12
+    },
+    {
+      "flagged": true,
+      "id": "AUD-08",
+      "kind": "checked_by_calculation",
+      "note": "FLAGGED STALENESS: 20 days elapsed between 'Last checked' and latest accepted result #6072; open parts remain strict positivity (#731) and further mass ratios (#6072).",
+      "printed_claim": "Card header says 'Last checked 2026-12-04' while listing accepted #731 (2026-12-14) and #6072 (2026-12-24)",
+      "printed_numeric": 0.0,
+      "recomputed": 20.0,
+      "rel_diff": 2e+31,
+      "source": "OpenRSI PC-844 live card (https://openrsi.foundation/openrsi-physics/commons/p/PC-000844/)",
+      "tol_rel": 0.5
+    },
+    {
+      "flagged": false,
+      "id": "AUD-SEQ-eta1",
+      "kind": "checked_by_calculation",
+      "note": "Certified enclosure (0.3428457811494287, 0.3428457811503692) vs printed 0.3428.",
+      "printed_claim": "Reported eta1 = 0.3428",
+      "printed_numeric": 0.3428,
+      "recomputed": 0.34284578114989894,
+      "rel_diff": 0.00013355061230731945,
+      "source": "arXiv:2408.15837v1 p. 6 Fig. 5 (PRE 83, 036606, 2011) vs certified enclosure",
+      "tol_rel": 0.0005
+    },
+    {
+      "flagged": false,
+      "id": "AUD-SEQ-eta2",
+      "kind": "checked_by_calculation",
+      "note": "Certified enclosure (0.1547515138837117, 0.1547515138858671) vs printed 0.1548.",
+      "printed_claim": "Reported eta2 = 0.1548",
+      "printed_numeric": 0.1548,
+      "recomputed": 0.15475151388478942,
+      "rel_diff": 0.00031321779851794287,
+      "source": "arXiv:2408.15837v1 p. 6 Fig. 5 (PRE 83, 036606, 2011) vs certified enclosure",
+      "tol_rel": 0.0005
+    },
+    {
+      "flagged": false,
+      "id": "AUD-SEQ-eta3",
+      "kind": "checked_by_calculation",
+      "note": "Certified enclosure (0.0901277691363307, 0.0901277691424230) vs printed 0.0901.",
+      "printed_claim": "Reported eta3 = 0.0901",
+      "printed_numeric": 0.0901,
+      "recomputed": 0.09012776913937684,
+      "rel_diff": 0.0003082035446930115,
+      "source": "arXiv:2408.15837v1 p. 6 Fig. 5 (PRE 83, 036606, 2011) vs certified enclosure",
+      "tol_rel": 0.0005
+    },
+    {
+      "flagged": false,
+      "id": "AUD-10",
+      "kind": "checked_by_calculation",
+      "note": "Exact geometric tail sum matches (2/256, 3/256).",
+      "printed_claim": "Exterior ray tail bounds past +-8: 2/256 and 3/256",
+      "printed_numeric": 0.01953125,
+      "recomputed": 0.01953125,
+      "rel_diff": 0.0,
+      "source": "OpenRSI #731 force-check/proof.md Sec. 4 & #1991",
+      "tol_rel": 1e-12
+    }
+  ],
+  "counts": {
+    "checked_by_calculation": 12,
+    "flagged": 2,
+    "manual_reading_only": 10
+  },
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "kind": "manual_reading_only",
+      "note": "Card source: proves existence of bell-shaped solitary waves for generalized monatomic Hertzian chains (eta=1) with doubly-exponential decay.",
+      "source": "arXiv:1105.3364v1 (Stefanov & Kevrekidis 2012)"
+    },
+    {
+      "id": "MAN-02",
+      "kind": "manual_reading_only",
+      "note": "Card source (p. 23 PNG visually inspected): precompressed diatomic Hertzian chain exponential asymptotics; explicitly flags missing solitary-wave mass ratios as an open question.",
+      "source": "arXiv:2102.07322v1 (Deng, Lustri & Porter 2021, DOI 10.1137/21M1398410)"
+    },
+    {
+      "id": "MAN-03",
+      "kind": "manual_reading_only",
+      "note": "Card source (p. 1 PNG visually inspected): zero-precompression woodpile chains via hybrid numerical-analytic exponential asymptotics; two Stokes curves and anti-resonance cancellation.",
+      "source": "arXiv:2105.02448v1 (Deng & Lustri 2021)"
+    },
+    {
+      "id": "MAN-04",
+      "kind": "manual_reading_only",
+      "note": "Card source: dimer FPUT nanopterons with exponentially small nonvanishing ripples; vanishing-ripple solitary waves highlighted as open.",
+      "source": "arXiv:2207.05121v1 (Faver & Hupkes 2022)"
+    },
+    {
+      "id": "MAN-05",
+      "kind": "manual_reading_only",
+      "note": "Card source: rigorous proof of countable sequence of homoclinic orbits near a saddle-center in 4th-order mKdV (not granular Hertzian dimer).",
+      "source": "arXiv:2412.01563v1 (Baldoma, Guardia & Pelinovsky 2024)"
+    },
+    {
+      "id": "MAN-06",
+      "kind": "manual_reading_only",
+      "note": "Card source: small-amplitude periodic traveling waves in dimer FPUT lattices without symmetry.",
+      "source": "arXiv:2412.17733v1 (Faver, Hupkes & Wright 2024)"
+    },
+    {
+      "id": "MAN-07",
+      "kind": "manual_reading_only",
+      "note": "All 8 card DOIs verified HTTP 200 via Crossref API (10.1007/s00332-013-9165-6, 10.1103/PhysRevE.83.036606, 10.1103/PhysRevE.92.062201, 10.1090/S0002-9939-05-07851-2, 10.1142/S0217979217420012, 10.1063/1.4974298, 10.1007/s11071-024-09853-9, 10.1137/21M1398410).",
+      "source": "Crossref-verified DOIs (Betti & Pelinovsky 2013; Jayaprakash et al. 2011; Kim et al. 2015; English & Pego 2005; Starosvetsky et al. 2017; Ahsan & Jayaprakash 2017; Espinosa et al. 2024)"
+    },
+    {
+      "id": "MAN-08",
+      "kind": "manual_reading_only",
+      "note": "Original problem proposal by Walter Lehn and numerical follow-up showing sharp wake minimum near eta = 0.342846.",
+      "source": "OpenRSI PC-844 issue #88 & comment 7387094217"
+    },
+    {
+      "id": "MAN-09",
+      "kind": "manual_reading_only",
+      "note": "Proves universal two-sided exp[-C(3/2)^x] bounds on integrated positive compression for every nonconstant bounded C^2 profile; leaves further mass ratios and pointwise positivity open.",
+      "source": "OpenRSI #6072 (accepted 2026-12-24)"
+    },
+    {
+      "id": "MAN-10",
+      "kind": "manual_reading_only",
+      "note": "Proves existence of eta_1 near 0.342845781149898224327436 via exact rational certificates; explicitly leaves pointwise nonnegativity of overlap (no bead separation) open.",
+      "source": "OpenRSI #731 (accepted 2026-12-14) & #1991 (confirmed 2026-12-17)"
+    }
+  ],
+  "schema": "pc844-audit/1"
+}
